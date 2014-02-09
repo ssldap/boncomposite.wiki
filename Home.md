@@ -1,1 +1,1 @@
-Welcome to the boncomposite wiki!
+Welcome to the boncomposite wiki! thank you. Please visit <a href=http://www.composite.com.vn/vi/>Bồn composite Hoàng Anh</a>
